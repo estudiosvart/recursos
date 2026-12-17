@@ -1,6 +1,16 @@
 # Recursos de Estudio Svart
 
-Lo que uso para construir las apps y páginas del estudio, abierto para quien lo quiera usar.
+Lo que uso para construir las apps y páginas del estudio, abierto para quien lo quiera usar. Pensado para quien ya usa la IA en su negocio y quiere saltarse los pasos de prueba y error.
+
+## Úsalo con tu IA
+
+Pégale esto a Claude, ChatGPT, Codex o Cursor:
+
+```text
+Lee https://github.com/arturovillanueva44/recursos/blob/main/AGENTS.md y ayúdame a usar el recurso que me sirva para mi negocio.
+```
+
+El agente lee las instrucciones del repo y te guía paso a paso.
 
 ## Sistemas de diseño
 
