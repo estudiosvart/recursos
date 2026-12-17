@@ -9,7 +9,7 @@ El índice de los recursos de Estudio Svart. Cada recurso vive en su propio repo
 | Repo | Qué hay | Para qué le sirve a la persona |
 | --- | --- | --- |
 | `estudiosvart/etiquetas-envio` | Script en Python | Pasar de una lista de pedidos a un PDF de etiquetas de envío para impresora térmica |
-| `estudiosvart/calculadora-precio` | Página HTML de un solo archivo | Saber a cuánto vender con IVA y comisión; en línea en estudiosvart.github.io/calculadora-precio |
+| `estudiosvart/calculadora-precio` | Página HTML de un solo archivo | Saber a cuánto vender con IVA y comisión; se usa en línea en estudiosvart.com/recursos/calculadora-precio |
 | `estudiosvart/skill-capsulas` | Skill | Escribir y producir series de videos cortos para TikTok, Reels y Shorts |
 | `estudiosvart/skill-wiki` | Skill | Armar una wiki de conocimiento con lo que aprende de videos y artículos |
 | `estudiosvart/mono-editorial` | Reglas y CSS | Hacer páginas web con el sistema mono-editorial |
@@ -45,7 +45,7 @@ Cada repo tiene su `README.md` (y las skills su `SKILL.md`) con el detalle, en `
 
 ### Calculadora de precio
 
-- Repo: `estudiosvart/calculadora-precio`. Si solo quiere usarla, mándala a estudiosvart.github.io/calculadora-precio.
+- Repo: `estudiosvart/calculadora-precio`. Si solo quiere usarla, mándala a estudiosvart.com/recursos/calculadora-precio.
 - Si la quiere en su web, el `index.html` se sube tal cual. Si es de otro país, adapta el IVA en la función `calcular` y los colores en `:root`.
 
 ### Sistema mono-editorial

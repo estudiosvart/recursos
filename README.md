@@ -5,7 +5,7 @@ Lo que uso para construir las apps y páginas del estudio, abierto para quien lo
 | Recurso | Qué hace | Tipo |
 | --- | --- | --- |
 | [etiquetas-envio](https://github.com/estudiosvart/etiquetas-envio) | De una lista de pedidos a un PDF de etiquetas de envío para impresora térmica | Script en Python |
-| [calculadora-precio](https://github.com/estudiosvart/calculadora-precio) | A cuánto vender con IVA y comisión descontados. [Úsala en línea](https://estudiosvart.github.io/calculadora-precio/) | Página HTML |
+| [calculadora-precio](https://github.com/estudiosvart/calculadora-precio) | A cuánto vender con IVA y comisión descontados. [Úsala en línea](https://estudiosvart.com/recursos/calculadora-precio/) | Página HTML |
 | [skill-capsulas](https://github.com/estudiosvart/skill-capsulas) | Series de videos cortos para TikTok, Reels y Shorts | Skill para Claude Code |
 | [skill-wiki](https://github.com/estudiosvart/skill-wiki) | Wiki de conocimiento con lo que aprendes de videos y artículos | Skill para Claude Code |
 | [mono-editorial](https://github.com/estudiosvart/mono-editorial) | Sistema de diseño: blanco, negro, un acento y letra monoespaciada | Diseño |
