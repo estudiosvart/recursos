@@ -32,7 +32,8 @@ Cada repo tiene su `README.md` (y las skills su `SKILL.md`) con el detalle, en `
 - Necesita Python 3.9+ y Google Chrome o Chromium. Sin dependencias.
 - Pídele sus datos de remitente y guárdalos en `remitente.json`.
 - Convierte sus pedidos (texto, captura o planilla) al formato de `ejemplo.json`. Si a un pedido le falta dirección, comuna, teléfono o nombre, pregúntale; no lo inventes.
-- Corre `python3 etiquetas.py pedidos.json --remitente remitente.json` y entrégale la ruta del PDF.
+- Pregúntale qué rollo usa: 100 × 150 mm (por defecto) o 100 × 100 mm (agrega `--cuadrada`).
+- Corre `python3 etiquetas.py pedidos.json --remitente remitente.json` (más `--cuadrada` si corresponde) y entrégale la ruta del PDF.
 - Antes del lote completo, sugiere imprimir una sola etiqueta para revisar el tamaño del rollo.
 
 ### Skills (`skill-capsulas`, `skill-wiki`)
