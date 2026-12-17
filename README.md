@@ -6,6 +6,10 @@ Lo que uso para construir las apps y páginas del estudio, abierto para quien lo
 
 - [Mono-editorial](sistemas-de-diseno/mono-editorial.md) — blanco, negro, un acento, todo en monoespaciada y líneas de 1px. Con su [CSS base](sistemas-de-diseno/mono-editorial.css) listo para copiar.
 
+## Scripts
+
+- [etiquetas-envio](scripts/etiquetas-envio/) — de una lista de pedidos a un PDF de etiquetas de envío para impresora térmica de 100 × 150 mm.
+
 ## Skills para Claude Code
 
 Se copian a `.claude/skills/` (o `.agents/skills/`) de tu proyecto y se llaman con `/<nombre>`.
