@@ -4,16 +4,17 @@ Instrucciones para cualquier agente de IA (Claude Code, Codex, Cursor, ChatGPT, 
 
 ## Qué es este repo
 
-Recursos de Estudio Svart, sacados de lo que el estudio usa de verdad para construir sus apps y páginas. Todo es genérico: no trae datos de ningún negocio real. Los ejemplos usan datos inventados.
+El índice de los recursos de Estudio Svart. Cada recurso vive en su propio repo público, sacado de lo que el estudio usa de verdad para construir sus apps y páginas. Todo es genérico: no trae datos de ningún negocio real. Los ejemplos usan datos inventados.
 
-| Carpeta | Qué hay | Para qué le sirve a la persona |
+| Repo | Qué hay | Para qué le sirve a la persona |
 | --- | --- | --- |
-| `scripts/etiquetas-envio/` | Script en Python | Pasar de una lista de pedidos a un PDF de etiquetas de envío para impresora térmica |
-| `skills/capsulas/` | Skill | Escribir y producir series de videos cortos para TikTok, Reels y Shorts |
-| `skills/wiki/` | Skill | Armar una wiki de conocimiento con lo que aprende de videos y artículos |
-| `sistemas-de-diseno/` | Reglas y CSS | Hacer páginas web con el sistema mono-editorial |
+| `estudiosvart/etiquetas-envio` | Script en Python | Pasar de una lista de pedidos a un PDF de etiquetas de envío para impresora térmica |
+| `estudiosvart/calculadora-precio` | Página HTML de un solo archivo | Saber a cuánto vender con IVA y comisión; en línea en estudiosvart.github.io/calculadora-precio |
+| `estudiosvart/skill-capsulas` | Skill | Escribir y producir series de videos cortos para TikTok, Reels y Shorts |
+| `estudiosvart/skill-wiki` | Skill | Armar una wiki de conocimiento con lo que aprende de videos y artículos |
+| `estudiosvart/mono-editorial` | Reglas y CSS | Hacer páginas web con el sistema mono-editorial |
 
-Cada carpeta tiene su propio `README.md` o `SKILL.md` con el detalle. Léelo antes de usarla.
+Cada repo tiene su `README.md` (y las skills su `SKILL.md`) con el detalle, en `https://github.com/estudiosvart/<repo>`. Léelo antes de usarlo.
 
 ## Cómo ayudar
 
@@ -27,20 +28,28 @@ Cada carpeta tiene su propio `README.md` o `SKILL.md` con el detalle. Léelo ant
 
 ### Etiquetas de envío
 
+- Repo: `estudiosvart/etiquetas-envio` (clónalo o baja `etiquetas.py`, `ejemplo.json` y `remitente.json`).
 - Necesita Python 3.9+ y Google Chrome o Chromium. Sin dependencias.
 - Pídele sus datos de remitente y guárdalos en `remitente.json`.
 - Convierte sus pedidos (texto, captura o planilla) al formato de `ejemplo.json`. Si a un pedido le falta dirección, comuna, teléfono o nombre, pregúntale; no lo inventes.
 - Corre `python3 etiquetas.py pedidos.json --remitente remitente.json` y entrégale la ruta del PDF.
 - Antes del lote completo, sugiere imprimir una sola etiqueta para revisar el tamaño del rollo.
 
-### Skills (`capsulas`, `wiki`)
+### Skills (`skill-capsulas`, `skill-wiki`)
 
-- Claude Code: copia la carpeta de la skill a `~/.claude/skills/<nombre>/` (todos sus proyectos) o a `.claude/skills/<nombre>/` (un proyecto). Se usa con `/<nombre>`.
+- Repos: `estudiosvart/skill-capsulas` (se usa como `capsulas`) y `estudiosvart/skill-wiki` (se usa como `wiki`). Cada uno trae un `SKILL.md`.
+- Claude Code: copia `SKILL.md` a `~/.claude/skills/<nombre>/` (todos sus proyectos) o a `.claude/skills/<nombre>/` (un proyecto). Se usa con `/<nombre>`.
 - Codex, Cursor y similares: va en `.agents/skills/<nombre>/`.
 - Sin agente con archivos: pega el contenido de `SKILL.md` al inicio del chat y sigue sus instrucciones.
 
+### Calculadora de precio
+
+- Repo: `estudiosvart/calculadora-precio`. Si solo quiere usarla, mándala a estudiosvart.github.io/calculadora-precio.
+- Si la quiere en su web, el `index.html` se sube tal cual. Si es de otro país, adapta el IVA en la función `calcular` y los colores en `:root`.
+
 ### Sistema mono-editorial
 
+- Repo: `estudiosvart/mono-editorial`.
 - Copia `mono-editorial.css` al proyecto y sigue las reglas de `mono-editorial.md`.
 - Cambia `--accent` por el color de su marca, con contraste AA sobre blanco.
 
