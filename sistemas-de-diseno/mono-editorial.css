@@ -1,0 +1,53 @@
+/* Mono-editorial · Estudio Svart · base lista para copiar */
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap");
+
+:root {
+  --paper: #ffffff;
+  --ink: #0e0e0e;
+  --accent: #1b3fa0; /* uno por proyecto, con contraste AA */
+  --rule: #e5e5e5;
+  --mute: #6e6e6e;
+  --soft: #f6f6f3;
+  --mono-display: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --mono-text: "DM Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --gutter: clamp(16px, 3vw, 40px);
+  --section-pad: clamp(56px, 8vw, 120px);
+  --measure: 680px;
+}
+
+*, *::before, *::after { box-sizing: border-box; border-radius: 0; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 15px/1.6 var(--mono-text);
+}
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 var(--gutter); }
+section { padding: var(--section-pad) 0; border-top: 1px solid var(--rule); }
+
+h1, h2, h3 { font-family: var(--mono-display); text-transform: uppercase; margin: 0 0 .5em; }
+h1 { font-size: clamp(36px, 7vw, 88px); font-weight: 700; line-height: .95; letter-spacing: -.04em; }
+h2 { font-size: 14px; font-weight: 600; }
+h2::before { content: "↘ "; }
+h3 { font-size: clamp(18px, 2vw, 26px); font-weight: 600; line-height: 1.15; }
+
+a { color: var(--accent); }
+article { max-width: var(--measure); font-size: 16px; line-height: 1.8; }
+.label { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--mute); }
+
+.btn {
+  display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px;
+  background: var(--ink); color: var(--paper); border: 1px solid var(--ink);
+  font: 600 13px var(--mono-display); text-transform: uppercase; text-decoration: none; cursor: pointer;
+}
+.btn:hover { background: var(--accent); border-color: var(--accent); }
+.btn--secondary { background: transparent; color: var(--ink); }
+
+.list { list-style: none; margin: 0; padding: 0; }
+.list li { display: flex; gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--rule); transition: transform .2s; }
+.list li:hover { transform: translateX(12px); }
+.list li:hover h3 { color: var(--accent); }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
